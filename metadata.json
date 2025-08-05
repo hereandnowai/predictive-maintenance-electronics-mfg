@@ -1,0 +1,6 @@
+{
+  "name": "Predictive Maintenance (Electronics Mfg)",
+  "description": "An AI-powered application for electronics manufacturing companies to reduce machine downtime and maintenance costs. It uses Industrial Internet of Things (IIoT) sensors, smart data analysis, and machine learning to predict equipment failures before they happen.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
